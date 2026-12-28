@@ -1,5 +1,3 @@
----
-
 # Hi, I'm Ali Tavassoli
 
 I'm a mathematics student from Tehran, Iran, on my way to studying **Computer Engineering**. I build software at the intersection of **artificial intelligence, privacy, and low-resource computing**.
